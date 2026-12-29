@@ -2,7 +2,7 @@
 
 ### An Intelligent Machine Learning-Based Crop Recommendation and Farm Advisory Platform
 
-![AgroWise AI Home Page](screenshots/home.png)
+![AgroWise AI Home Page](screenshots/home.png) 
 
 AgroWise AI is a full-stack intelligent agriculture platform developed to support data-driven crop selection using Machine Learning and agricultural data. The system analyses soil nutrients and environmental conditions to recommend suitable crops, helping users make more informed agricultural decisions.
 
